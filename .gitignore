@@ -23,5 +23,27 @@ dist-ssr
 *.sln
 *.sw?
 
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*
+
+# Supabase
+.supabase
+supabase/.branches
+supabase/.temp
+
+# Storybook
 *storybook.log
 storybook-static
+
+# Testing
+coverage
+.nyc_output
+
+# Build outputs
+build
+out
